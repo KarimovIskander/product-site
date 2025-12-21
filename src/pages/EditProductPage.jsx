@@ -185,7 +185,7 @@ const EditProductPage = () => {
               <span className="switch-slider"></span>
             </div>
             <span className="switch-text">
-              {formData.published ? 'Published' : 'Draft'}
+              {formData.published ? 'Опубликованный' : 'Draft'}
             </span>
           </label>
           <p className="hint">
