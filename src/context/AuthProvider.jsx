@@ -13,7 +13,7 @@ export const AuthProvider = ({ children }) => {
         user: { 
           username, 
           id: userId,
-          role: username === 'admin' ? 'admin' : 'user' 
+          role: username == 'user' 
         }
       };
     }
@@ -48,7 +48,7 @@ export const AuthProvider = ({ children }) => {
       user: { 
         username, 
         id: userId,
-        role: username === 'admin' ? 'admin' : 'user' 
+        role: username == 'user' 
       }
     });
   };
